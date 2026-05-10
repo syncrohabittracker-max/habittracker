@@ -1,0 +1,5 @@
+{
+  "appId": "com.parma.habittracker",
+  "appName": "Habit Tracker",
+  "webDir": "dist"
+}
